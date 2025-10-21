@@ -1,0 +1,3 @@
+[submodule "sora2"]
+	path = sora2
+	url = https://github.com/GeekGallifrey/Sora2_SoraGenerator_Org.git
